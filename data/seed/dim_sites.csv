@@ -1,0 +1,9 @@
+site_id,site_name,site_type,city,capacity,opening_date
+S001,Tour Montparnasse Corporate,corporate,Paris,450,2018-03-15
+S002,Lycee Victor Hugo,school,Lyon,650,2015-09-01
+S003,Ecole Mediterranee,school,Marseille,550,2016-09-01
+S004,CHU Pellegrin,hospital,Bordeaux,900,2010-06-01
+S005,Euratechnologies Campus,corporate,Lille,380,2020-01-10
+S006,Residence Les Oliviers,senior_home,Toulouse,200,2012-04-20
+S007,Hopital Laennec,hospital,Nantes,750,2008-11-05
+S008,Residence Belle Fontaine,senior_home,Strasbourg,180,2014-07-15

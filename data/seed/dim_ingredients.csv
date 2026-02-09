@@ -1,0 +1,31 @@
+ingredient_id,ingredient_name,category,unit,unit_cost_cents
+I001,Pommes de Terre,vegetables,kg,120
+I002,Carottes,vegetables,kg,95
+I003,Oignons,vegetables,kg,110
+I004,Tomates,vegetables,kg,185
+I005,Haricots Verts,vegetables,kg,210
+I006,Courgettes,vegetables,kg,165
+I007,Champignons de Paris,vegetables,kg,290
+I008,Pommes Golden,fruits,kg,155
+I009,Citrons,fruits,kg,220
+I010,Oranges,fruits,kg,175
+I011,Bananes,fruits,kg,130
+I012,Boeuf (Paleron),meat,kg,1450
+I013,Poulet Entier,meat,kg,680
+I014,Veau (Epaule),meat,kg,1820
+I015,Porc (Echine),meat,kg,780
+I016,Agneau (Gigot),meat,kg,1690
+I017,Cabillaud,fish,kg,1250
+I018,Saumon Frais,fish,kg,1580
+I019,Thon Rouge,fish,kg,2200
+I020,Crevettes,fish,kg,1890
+I021,Lait Entier,dairy,L,92
+I022,Beurre Doux,dairy,kg,820
+I023,Gruyere Rape,dairy,kg,980
+I024,Creme Fraiche,dairy,L,340
+I025,Riz Basmati,grains,kg,185
+I026,Pates Penne,grains,kg,125
+I027,Farine T55,grains,kg,78
+I028,Quinoa,grains,kg,450
+I029,Cumin Moulu,spices,kg,3200
+I030,Herbes de Provence,spices,kg,2800

@@ -1,0 +1,6 @@
+supplier_id,supplier_name,region,quality_rating,avg_delivery_days,contract_start
+SUP001,Terroirs de France,Ile-de-France,5,2,2020-01-15
+SUP002,Provence Distribution,Provence-Alpes-Cote d Azur,4,3,2019-06-01
+SUP003,Loire Frais,Pays de la Loire,4,2,2021-03-10
+SUP004,Discount Agro Express,Hauts-de-France,2,5,2023-09-01
+SUP005,Grand Est Alimentaire,Grand Est,3,3,2022-01-20

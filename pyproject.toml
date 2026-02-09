@@ -1,0 +1,69 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "data-driven-decisions-dashboard"
+version = "1.0.0"
+description = "Streamlit analytics dashboard for collective catering — track menu performance, food costs, nutrition compliance and waste across sites."
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.10"
+authors = [
+    { name = "Moussa Diakite", email = "moussa.diakite1304@gmail.com" },
+]
+keywords = ["streamlit", "dashboard", "analytics", "duckdb", "catering", "data-visualization"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Topic :: Office/Business",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Scientific/Engineering :: Visualization",
+]
+dependencies = [
+    "streamlit>=1.30.0",
+    "plotly>=5.18.0",
+    "duckdb>=0.9.0",
+    "pandas>=2.1.0",
+    "pydantic>=2.5.0",
+    "pydantic-settings>=2.1.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.4.0",
+    "ruff>=0.1.0",
+    "mypy>=1.7.0",
+    "pandas-stubs>=2.1.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/moussadiakite/data-driven-decisions-dashboard"
+Repository = "https://github.com/moussadiakite/data-driven-decisions-dashboard"
+Issues = "https://github.com/moussadiakite/data-driven-decisions-dashboard/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+target-version = "py310"
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "N", "W", "UP", "B", "SIM"]
+ignore = ["E501"]
+
+[tool.ruff.lint.isort]
+known-first-party = ["dashboard"]
+
+[tool.mypy]
+python_version = "3.10"
+strict = true
+warn_return_any = true
+warn_unused_configs = true
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
